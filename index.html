@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>FANZA「極MSGK」販売ページ</title>
+
+  <!-- GA4タグ -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M4M16RJXCX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-M4M16RJXCX');
+  </script>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+  </style>
+</head>
+<body>
+  <p>FANZA「極MSGK」販売ページへ向かいます<br>
+     自動で移動しない場合は <a id="link" href="https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_650049/?utm_source=pixiv_F&utm_medium=text&utm_campaign=gokuMSGK">こちらをクリック</a> してください。</p>
+
+  <script>
+    // リダイレクト先URL（UTMなしでも可）
+    const redirectURL = "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_650049/?utm_source=pixiv_F&utm_medium=text&utm_campaign=gokuMSGK";
+
+    // 1秒後にリダイレクト
+    setTimeout(() => {
+      window.location.href = redirectURL;
+    }, 1000);
+
+    // 手動クリック用リンクにURLをセット
+    document.getElementById("link").href = redirectURL;
+  </script>
+</body>
+</html>
